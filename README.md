@@ -1,327 +1,162 @@
 <div align="center">
 
-# Hey there, I'm Rahul Challa! 👋
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2600&pause=900&color=7EE787&center=true&vCenter=true&width=640&lines=hey%2C+I'm+Rahul+%F0%9F%91%8B;I+build+fast%2C+reliable+AI+%2B+backend+systems;currently+wrangling+robot+data+%40+DeepMind;powered+by+coffee.+debugged+by+more+coffee." alt="hey, I'm Rahul - I build fast, reliable AI + backend systems" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Software+Engineer;Building+Scalable+Systems;ML+%26+AI+Enthusiast;Graduate+Student+%40+UCR" alt="Typing SVG" />
+<br/>
 
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:challaviswanadhrahul@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rahulchalla13/)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rahul-challa)
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white)](https://rahul-challa.github.io/Portfolio)
+<img src="assets/terminal.svg" alt="terminal: whoami → Rahul Challa, software engineer" width="100%" />
 
-</div>
+<br/><br/>
 
----
-
-## About Me
-
-Hey! I'm a software engineer and grad student at **UC Riverside** working on my Master's in Computer Science. I love building things that scale - whether it's distributed systems handling millions of requests, ML models that actually work in production, or cloud infrastructure that doesn't break at 3 AM.
-
-Currently diving deep into **reinforcement learning** for CPU autotuning (because who doesn't want computers to optimize themselves?). When I'm not coding, you'll find me exploring new tech, contributing to open source, or debugging why my Docker container won't start.
-
-**Quick Facts:**
-- 🎓 MS in Computer Science @ UC Riverside (2024-2025)
-- 📍 Based in Riverside, CA
-- 🔥 Currently working on: Autotuning frameworks, distributed systems, and ML research
-- 💬 Ask me about: System design, ML deployment, or why Go is awesome for microservices
-
----
-
-## Tech Stack
-
-<div align="center">
-
-### Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
-
-### Backend & Frameworks
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![gRPC](https://img.shields.io/badge/gRPC-4285F4?style=for-the-badge&logo=grpc&logoColor=white)
-
-### Frontend
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-### Machine Learning & AI
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-
-### Databases
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6?style=for-the-badge&logo=amazon-dynamodb&logoColor=white)
-
-### Cloud & DevOps
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+[![site](https://img.shields.io/badge/rahulchalla.com-0a0a0d?style=flat-square&logo=googlechrome&logoColor=7EE787)](https://rahulchalla.com)
+[![linkedin](https://img.shields.io/badge/LinkedIn-0a0a0d?style=flat-square&logo=linkedin&logoColor=58A6FF)](https://www.linkedin.com/in/rahulchalla13/)
+[![email](https://img.shields.io/badge/say_hi-0a0a0d?style=flat-square&logo=gmail&logoColor=FFA657)](mailto:challaviswanadhrahul@gmail.com)
+![views](https://komarev.com/ghpvc/?username=rahul-challa&style=flat-square&color=0a0a0d&label=visitors)
 
 </div>
 
 ---
 
-## What I'm Working On
+### 🕹️ choose your path
 
-<div align="center">
+<details>
+<summary><b>💼 &nbsp;I'm hiring</b></summary>
+<br/>
 
-![Research](https://img.shields.io/badge/Research-Autotuning%20Framework-blue?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-Active-success?style=for-the-badge)
-![Language](https://img.shields.io/badge/Language-Python-yellow?style=for-the-badge)
+> **TL;DR** — Software engineer in the SF Bay Area. Backend, distributed systems and AI infra. M.S. CS from UC Riverside.
+>
+> Right now I'm a Robotics Data Engineer at **Google DeepMind** (contract), building the tooling that keeps robot training data clean. Before that I routed LLMs at sub-second latency for Saayam for All, and taught CPUs to tune themselves with reinforcement learning at UCR.
+>
+> The full story (with all the numbers) lives at **[rahulchalla.com](https://rahulchalla.com)**.
 
-</div>
+</details>
 
-Currently building an **autotuning framework for CPU optimization** using reinforcement learning. Think of it as teaching computers to optimize themselves - pretty cool, right? I'm also working on validation pipelines for large-scale CPU experiments on Google Cloud, because running simulations locally just doesn't cut it anymore.
+<details>
+<summary><b>👩‍💻 &nbsp;I'm a dev, show me code</b></summary>
+<br/>
 
----
+Scroll down to **side quests** 👇 — or, if you write LaTeX in VS Code, go grab **[TexMex](https://marketplace.visualstudio.com/search?term=TexMex&target=VSCode)**. Live PDF preview, real-time collab, zero dependencies. 1,200+ people already use it, so it's probably fine. 😄
 
-## Experience
+</details>
 
-### Graduate Research Project, Autotuning Framework
-**UC Riverside | July 2025 - Present**
+<details>
+<summary><b>☕ &nbsp;I'm just here for the vibes</b></summary>
+<br/>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=google-cloud&logoColor=white)
-![Reinforcement Learning](https://img.shields.io/badge/RL-Research-purple?style=flat-square)
+When I'm not at a keyboard I'm making art, experimenting in the kitchen, or on a slightly-too-serious quest for the perfect cup of coffee. Recommendations welcome.
 
-Building the future of CPU optimization! Working on an autotuning framework that uses reinforcement learning to reduce simulation errors to under 5%. Also architecting validation pipelines on GCP for large-scale experiments - because who has time to run things locally?
+</details>
 
-**Key Wins:**
-- Reduced simulation error to <5% using RL algorithms
-- Built scalable validation pipelines on GCP
-- Integrated multiple CPU simulators (MacSim, Sniper, Z-Sim)
+<details>
+<summary><b>🎲 &nbsp;surprise me</b></summary>
+<br/>
 
----
+```text
+fun fact #1  I once rewrote Python UDFs into Apache Sedona and a 91% latency drop fell out
+fun fact #2  my rate limiter says "no" to 100,000 requests per second without breaking a sweat
+fun fact #3  my RL model can guess an unknown CPU's config ~90% of the time
+fun fact #4  I built a real-time sign-language translator that hits 98% accuracy
+```
 
-### Software Engineering Fellow
-**Headstarter AI | July 2024 - September 2024**
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
-
-Automated everything that could be automated (because manual deployments are so 2010). Cut deployment time by 25%, optimized database queries by 18%, and built microservices that actually scale.
-
-**Key Wins:**
-- 🚀 25% faster deployments with automated CI/CD
-- ⚡ 18% query latency reduction
-- 📈 10K+ API requests/month handled smoothly
+</details>
 
 ---
 
-### Undergraduate Student Researcher, ASL Translation System
-**SOA University | February 2024 - June 2024**
+### 🧙 character sheet
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![MediaPipe](https://img.shields.io/badge/MediaPipe-FF6F00?style=flat-square&logo=google&logoColor=white)
-
-Led a team to build a real-time ASL-to-text translator. Because communication should be accessible to everyone. Achieved 98.9% accuracy and made it fast enough for real-time use.
-
-**Key Wins:**
-- 🎯 98.9% accuracy on ASL translation
-- ⚡ 35% faster inference time
-- 📊 Trained on 13K+ hand gesture images
-
----
-
-### Data Science Intern, Risk Management
-**Coding Rajas Technologies | August 2023 - September 2023**
-
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
-
-Built a fraud detection system that actually works in production. Processed 1000 transactions per minute with 94% F1-score. Because catching fraudsters is important, but doing it fast is even better.
-
-**Key Wins:**
-- 🛡️ 94% F1-score on fraud detection
-- ⚡ 40% faster preprocessing
-- 📊 1000 transactions/min processing
+```yaml
+name:      Rahul Challa
+class:     Backend Mage (subclass: AI Infra)
+location:  SF Bay Area
+level:     M.S. Computer Science · UC Riverside
+equipped:  [Python, Go, TypeScript, Java, C++]
+passives:
+  - turns "it's slow" into "it's sub-500ms"
+  - reads logs for fun (mostly)
+  - asks "how far can it scale?" about everything
+weakness:  a good espresso menu
+```
 
 ---
 
-### AI Intern, Model Training
-**Pantech ProEd Pvt Ltd | July 2023 - August 2023**
+### 🗺️ side quests
 
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+<table>
+<tr>
+<td width="50%" valign="top">
 
-Built image classification services and automated the boring stuff (data labeling, model training). Because life's too short to label images manually.
+**🔥 Wildfire Twin**<br/>
+<sub>A live digital twin that simulates wildfires spreading across 11.5M building footprints. Kafka → Spark → Sedona → a Streamlit dashboard, all in real time.</sub>
 
-**Key Wins:**
-- 🖼️ 85% accuracy on real-world image classification
-- 🤖 50% faster training pipeline
-- 🚀 Production-ready REST API
+<sub>`Kafka` `Spark` `Sedona` `DuckDB` `H3`</sub>
 
----
+</td>
+<td width="50%" valign="top">
 
-## Featured Projects
+**📝 TexMex**<br/>
+<sub>A LaTeX editor that lives inside VS Code. Google Docs-style live collaboration over WebSockets, instant PDF preview, even on 10K-line papers.</sub>
 
-### TexMex - LaTeX Editor for VS Code
-<div align="left">
+<sub>`TypeScript` `Node.js` `WebSocket` · **1,200+ users**</sub>
 
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Users](https://img.shields.io/badge/Users-500+-green?style=flat-square)
-![Rating](https://img.shields.io/badge/Rating-4.5%2F5-yellow?style=flat-square)
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-A VS Code extension that makes LaTeX editing actually enjoyable. Real-time PDF preview, auto-sync, and it handles 10K+ line documents without breaking a sweat.
+**🚦 Distributed Rate Limiter**<br/>
+<sub>A Go bouncer for your API. Token buckets, gRPC + REST, 100K+ req/s, sub-millisecond decisions.</sub>
 
-**Cool Stuff:**
-- Real-time PDF rendering (sub-100ms latency)
-- Auto-sync between .tex and PDF
-- Handles massive documents like a champ
+<sub>`Go` `gRPC` `REST`</sub>
 
-[![VS Code Marketplace](https://img.shields.io/badge/VS_Code_Marketplace-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)](https://marketplace.visualstudio.com/)
+</td>
+<td width="50%" valign="top">
 
-</div>
+**🏦 Private Credit Engine**<br/>
+<sub>Spring Boot microservices for credit facilities, borrowers and covenants. Locked down with OAuth2/JWT and tested in layers so nobody's loan math goes wrong.</sub>
 
----
+<sub>`Java` `Spring Boot` `PostgreSQL` `Cucumber`</sub>
 
-### BitTrader - Self-Supervised Trading Model
-<div align="left">
+</td>
+</tr>
+</table>
 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![ROI](https://img.shields.io/badge/ROI-8.3%25-green?style=flat-square)
-![Uptime](https://img.shields.io/badge/Uptime-99.9%25-success?style=flat-square)
-
-A self-training trading bot that actually makes money (in simulation, of course). Executed 1,200+ trades with 8.3% ROI. Because why not let AI handle the trading while you sleep?
-
-**Cool Stuff:**
-- Self-training model (it learns from its mistakes)
-- 99.9% uptime on Render Cloud
-- Real-time Telegram alerts
-- CI/CD pipeline for zero-downtime deployments
-
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rahul-challa)
-
-</div>
+<p align="center"><sub>more quests at <a href="https://rahulchalla.com">rahulchalla.com</a> →</sub></p>
 
 ---
 
-### Distributed API Rate Limiter
-<div align="left">
+### 🎒 inventory
 
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![gRPC](https://img.shields.io/badge/gRPC-4285F4?style=flat-square&logo=grpc&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![RPS](https://img.shields.io/badge/RPS-100k+-blue?style=flat-square)
-
-Built a rate limiter in Go that handles 100k+ requests per second. Because APIs need protection, and doing it at scale is the fun part.
-
-**Cool Stuff:**
-- Token Bucket algorithm (classic, but it works)
-- Sub-millisecond latency
-- 99% reduction in API abuse
-- Works with both gRPC and REST
-
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rahul-challa)
-
-</div>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,go,ts,java,cpp,pytorch,sklearn,opencv&perline=8" alt="languages and ML" /><br/>
+  <img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs,spring,postgres,redis,kafka,docker&perline=8" alt="backend and data" /><br/>
+  <img src="https://skillicons.dev/icons?i=aws,gcp,githubactions,linux,git,vscode,latex&perline=8" alt="infra and tools" />
+</p>
 
 ---
 
-### FinSight - AI-Powered Personal Finance Platform
-<div align="left">
+### 🏆 achievements unlocked
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Accuracy](https://img.shields.io/badge/Accuracy-94%25-green?style=flat-square)
-
-Your personal finance assistant that actually understands your spending. ML-powered transaction classification with 94% accuracy. Because budgeting shouldn't be a pain.
-
-**Cool Stuff:**
-- Automatic transaction categorization
-- AI-generated budget insights
-- Real-time processing
-- Beautiful React dashboard
-
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rahul-challa)
-
-</div>
+<p align="center">
+🥉 <b>Top 3</b> UCRPC '24 &nbsp;·&nbsp; 🎓 <b>HEST Scholar</b> '25 &nbsp;·&nbsp; 🔟 <b>Top 10</b> Byte Verse '23 &nbsp;·&nbsp; 🔟 <b>Top 10</b> Xperiments '22 &nbsp;·&nbsp; ☁️ <b>Google Cloud Facilitator</b> '22
+</p>
 
 ---
 
-## Achievements & Recognition
+### 🐍 a snake is eating my commits
 
-<div align="center">
-
-![HEST Scholarship](https://img.shields.io/badge/HEST_Scholarship-2025-blue?style=for-the-badge)
-![UCRPC](https://img.shields.io/badge/UCRPC-Top_3_2024-green?style=for-the-badge)
-![Byte Verse](https://img.shields.io/badge/Byte_Verse-Top_10_2023-yellow?style=for-the-badge)
-![Xperiments](https://img.shields.io/badge/Xperiments-Top_10_2022-orange?style=for-the-badge)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-Facilitator_2022-blue?style=for-the-badge)
-
-</div>
-
----
-
-## GitHub Stats
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=rahul-challa&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=36BCF7&icon_color=36BCF7&include_all_commits=true&count_private=true)
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=rahul-challa&theme=radical&hide_border=true&background=0D1117&ring=36BCF7&fire=36BCF7&currStreakLabel=36BCF7)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rahul-challa&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=36BCF7&langs_count=8)
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=rahul-challa&theme=radical&hide_border=true&bg_color=0D1117&color=36BCF7&line=36BCF7&point=FFFFFF&area=true)
-
-</div>
-
----
-
-## Let's Connect!
-
-<div align="center">
-
-Always down to chat about tech, collaborate on projects, or just geek out about the latest framework. Hit me up!
-
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:challaviswanadhrahul@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rahulchalla13/)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rahul-challa)
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white)](https://rahul-challa.github.io/Portfolio)
-
-</div>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rahul-challa/rahul-challa/output/github-snake-dark.svg" />
+    <img alt="contribution snake" src="https://raw.githubusercontent.com/rahul-challa/rahul-challa/output/github-snake.svg" width="100%" />
+  </picture>
+</p>
 
 ---
 
 <div align="center">
 
-![Profile Views](https://komarev.com/ghpvc/?username=rahul-challa&style=for-the-badge&color=blue&label=Profile+Views)
-![GitHub Followers](https://img.shields.io/github/followers/rahul-challa?style=for-the-badge&color=blue&label=Followers)
+**Want to build something fast together?** → [rahulchalla.com](https://rahulchalla.com) · [LinkedIn](https://www.linkedin.com/in/rahulchalla13/) · [email](mailto:challaviswanadhrahul@gmail.com)
 
-**Thanks for stopping by!** ⭐️
+<sub>powered by coffee ☕ · debugged by more coffee</sub>
 
 </div>
