@@ -86,9 +86,11 @@ weakness:  a good espresso menu
 <td width="50%" valign="top">
 
 **🔥 Wildfire Twin**<br/>
-<sub>A live digital twin that simulates wildfires spreading across 11.5M building footprints. Kafka → Spark → Sedona → a Streamlit dashboard, all in real time.</sub>
+<sub>A live map of California fires and what the wind could push them toward. Start your own fire and see which hospitals and schools are in its path. Began as a Kafka → Spark → Sedona pipeline.</sub>
 
-<sub>`Kafka` `Spark` `Sedona` `DuckDB` `H3`</sub>
+<sub><a href="https://rahulchalla.com/wild-fire-twin/"><b>try the live demo →</b></a></sub>
+
+<sub>`Kafka` `Spark` `Sedona` `TypeScript` `MapLibre`</sub>
 
 </td>
 <td width="50%" valign="top">
