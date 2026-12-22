@@ -24,7 +24,7 @@
 <text x="24" y="130" clip-path="url(#c2)"><tspan class="p">rahul@bay-area:~$ </tspan><tspan class="c">cat now.txt</tspan></text>
 <text x="24" y="157" class="o" clip-path="url(#c3)">Robotics Data Engineer @ Google DeepMind - keeping robot data clean</text>
 <text x="24" y="184" clip-path="url(#c4)"><tspan class="p">rahul@bay-area:~$ </tspan><tspan class="c">ls ~/side-quests</tspan></text>
-<text x="24" y="211" class="o" clip-path="url(#c5)">wildfire-twin/  texmex/  rate-limiter/  credit-engine/</text>
+<text x="24" y="211" class="o" clip-path="url(#c5)">schemaagent/  wildfire-twin/  agent-trace/  texmex/  raft-kv/</text>
 <text x="24" y="238" clip-path="url(#c6)"><tspan class="p">rahul@bay-area:~$ </tspan><tspan class="c">ls ~/when-not-coding</tspan></text>
 <text x="24" y="265" class="o" clip-path="url(#c7)">art/  cooking/  coffee/  leetcode/</text>
 <text x="24" y="292" clip-path="url(#c8)"><tspan class="p">rahul@bay-area:~$ </tspan><tspan class="c">./next --question</tspan></text>
